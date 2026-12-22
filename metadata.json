@@ -1,0 +1,6 @@
+{
+  "name": "MAXTEAM",
+  "description": "MAXTEAM — retro voxel 3D kickboxing gym runner with Oleksii Pokryshka, Chumak, Stah, and Coach Artur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
